@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Lucida Sans", sans-serif;
+    font-size: var(--font-size-md);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: rgb(207, 200, 200);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: burlywood;
+    padding: 30px;
+    width: 100%;
+    color: rgb(66, 17, 17);
+    font-size: 1.5rem;
+    border-radius: 0.6rem;
+    margin-bottom: 20px;
+}
+
+.bloggtitel {
+    margin-left: 5%;
+    font-weight: 700;
+  }
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: transform .3s;
+    display: inline-block;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+a:hover {
+    -ms-transform: scale(1.2, 1.2);
+    -webkit-transform: scale(1.2, 1.2);
+    transform: scale(1.2, 1.2);
+    cursor: pointer;
+}
+
+nav {
+    margin-right: 5%;
+}
+
+li {
+    list-style: none;
+    display: inline;
+    padding: 15px;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60%;
+  padding: 30px;
+  height: 75%;
+  flex-direction: column;
+  border: 0.1rem solid #aaa;
+  background-color: #aaa;
+  border-radius: 0.6rem;
+  min-width: 60%;
+  margin-left: 100px;
+}
+
+form {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+}
+
+#postContainer .card {
+  margin-bottom: 20px;
+}
+
+#title, #author{
+  display: flex;
+  padding: 5px;
+  width: 75%;
+  margin-bottom: 5px;
+  
+}
+
+#newPosttext {
+  padding: 5px 6px;
+  height: 15rem;
+  width: 50rem;
+ /* overflow-y: scroll;*/
+  margin-right: 10px;
+  font-size: 1rem;
+
+}
+
+#buttonImg{
+  height: 2.5rem;
+}
+
+#btnSend{
+  height: 3rem;
+  margin-left: 5px;
+
+}
+
+#btnClear {
+  margin-left: 10px;
+  background-color: rgb(66, 17, 17);
+  color: rgb(207, 200, 200);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  
+}
+
+#btnClear:hover {
+  background-color: #a52a2a;
+}
+
+#btnSend,
+#btnClear {
+  display: block;
+  margin: 10px 0; 
+  
+}
+
+.leftcolumn {
+  float: left;
+  width: 70%;
+  margin-left: 20px;
+}
+
+.rightcolumn {
+  float: left;
+  width: 25%;
+  margin-left: 20px;
+}
+
+h2 {
+margin-top: 5px;
+margin-bottom: 5px;
+}
+
+h3 {
+margin-top: 5px;
+margin-bottom: 5px;
+font-size: .75rem ;
+}
+
+.img-container {
+  width: 50%;
+  height: auto;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 0.6rem;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+div.card:hover {
+  border: 1px solid #777;
+}
+
+.bio-image {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+.card {
+  background-color: #aaa;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 0.6rem;
+}
+
+.card_2 {
+  background-color: #aaa;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 0.6rem;
+  align-items: center;
+}
+
+/*Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 10px;
+  margin-top: 5px;
+  text-align: left;
+  font-size: 0.75rem;
+}
+

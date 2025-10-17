@@ -1,0 +1,140 @@
+/* ---------- MEDIA QUERIES ---------- */
+
+/* liten laptop */
+@media screen and (max-width: 1024px) {
+  header,
+  .container,
+  .footer {
+    width: 90%;
+    max-width: 700px;
+    padding: 0.8em;
+  }
+
+  .bloggtitel {
+    font-size: 2.2em;
+    text-align: center;
+  }
+
+  nav ul {
+    text-align: center;
+    padding: 0;
+  }
+
+  .addNewpost {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #newPosttext {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  #btnSend,
+  #btnClear {
+    width: 100%;
+  }
+}
+
+/* skärm i mellanstorlek */
+@media screen and (max-width: 768px) {
+  header,
+  .container,
+  .footer {
+    width: 95%;
+    padding: 0.6em;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .container {
+    margin: 0 auto;
+  }
+
+  #newPosttext {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .button-column {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  #btnSend,
+  #btnClear {
+    width: auto;
+  }
+
+  .card,
+  .card_2 {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+
+  .leftcolumn,
+  .rightcolumn {
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* mobiltelefon */
+@media screen and (max-width: 480px) {
+  header,
+  .container,
+  .footer {
+    width: 98%;
+    padding: 0.5em;
+  }
+
+  .bloggtitel {
+    font-size: 1.6em;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .addNewpost {
+    width: 100%;
+    padding: 10px;
+  }
+
+  #title,
+  #author,
+  #newPosttext {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  #btnSend,
+  #btnClear {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .card,
+  .card_2 {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+
+  .img-container img {
+    width: 100%;
+    height: auto;
+  }
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="styles.css">
+      <link rel="stylesheet" href="media.css">
+      <script src="app.js" defer></script>
+      <title>'Vandringsblogg'</title>
+  </head>
+
+  <body>
+      <header>
+        <h1 class="bloggtitel">Vandringsbloggen</h1>
+          <nav>
+            <ul>
+             <li class="nav1"><a href="history.html">Alla inlägg</a></li>
+                  
+            </ul>
+        </nav>
+    </header>
+<main>
+  <div class="container">
+       
+       
+          <!--  <form action=""> -->
+
+           
+          <div class="addNewpost">
+             <div class="user-title">
+              <label for="Title">Titel:</label>
+              <input id="title" type="text" />
+            </div>
+            <div class="user-author">
+              <label for="Author">Författare:</label>
+              <input id="author" type="text" />
+            </div>
+          <input type = "text" id = "newPosttext" placeholder ="Skriv här...">
+          <button id = "btnSend"><img src="send-svgrepo-com.svg" id="buttonImg" ></button>
+          <button id="btnClear">Radera alla inlägg</button>
+          </div>
+      </div>
+    
+
+      <div id ="newPost">
+
+          <ul id="postContainer">
+
+              </ul>
+      </div>
+
+<div class="footer">
+  <p>Upphovsrätt &copy; 2025 Anna Angvall-Skeppstedt - Alla rättigheter förbehållna</p>
+</div>
+
+  </main>
+  </body>
+  </html>
